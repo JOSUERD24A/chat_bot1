@@ -155,12 +155,35 @@ function nav_active(string $needle): string {
     <ul class="navbar-nav">
 
       <!-- 🔹 PRIMER ITEM: Preguntas frecuentes -->
+     
+     <!-- Preguntas (FAQ) -->
       <li class="nav-item">
         <a class="nav-link<?= nav_active('/dashboard.php') ?>" href="<?= $BASE_PAGES ?>/dashboard.php">
           <div class="icon">
             <i class="fa-regular fa-circle-question"></i>
           </div>
-          <span class="nav-link-text">Preguntas frecuentes</span>
+          <span class="nav-link-text">Preguntas</span>
+        </a>
+      </li>
+
+ <!-- Preguntas no respondidas -->
+      <li class="nav-item">
+        <a class="nav-link<?= nav_active('/preguntas_no_respondidas.php') ?>" href="<?= $BASE_PAGES ?>/preguntas_no_respondidas.php">
+          <div class="icon">
+            <i class="fa-solid fa-inbox"></i>
+          </div>
+          <span class="nav-link-text">Preguntas no respondidas</span>
+        </a>
+      </li>
+
+
+            <!-- Eventos de la facultad -->
+      <li class="nav-item">
+        <a class="nav-link<?= nav_active('/eventos_facultad.php') ?>" href="<?= $BASE_PAGES ?>/eventos_facultad.php">
+          <div class="icon">
+            <i class="fa-solid fa-calendar-days"></i>
+          </div>
+          <span class="nav-link-text">Eventos de la facultad</span>
         </a>
       </li>
 

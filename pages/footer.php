@@ -3,7 +3,7 @@
   <div class="container-fluid">
     <div class="row align-items-center">
       <div class="col-md-6 text-sm text-secondary">
-        <?= date('Y'); ?> © <strong>Veterinaria</strong>
+        <?= date('Y'); ?> © <strong>ChatBot</strong>
       </div>
       <div class="col-md-6">
         <ul class="nav justify-content-md-end">
