@@ -1,0 +1,8 @@
+[29-Sep-2025 21:56:53 UTC] [PAGO OK] idVenta=-OaLD0R0P0HqZGSrtweJ idPago=PG_1759182992 http=200
+[29-Sep-2025 23:13:14 UTC] [PAGO OK] idVenta=-Oa6cMWfdBIOz1ansdQn idPago=PG_1759187579 http=200
+[30-Sep-2025 14:47:22 UTC] [PAGO OK] idVenta=-OaN2TLRKcPkhVoFpBTI idPago=PG_1759243618 http=200
+[30-Sep-2025 14:53:35 UTC] [PAGO EXCEPTION] idVenta=-OaN2TLRKcPkhVoFpBTI idPago=PG_1759243966 err=Comprobante no recibido: No se envió ningún archivo.
+[30-Sep-2025 14:53:46 UTC] [PAGO OK] idVenta=-OaN2TLRKcPkhVoFpBTI idPago=PG_1759243966 http=200
+[30-Sep-2025 15:06:24 UTC] [PAGO OK] idVenta=-OaQ8GVxj11GrUf9gBjy idPago=PG_1759244740 http=200
+[30-Sep-2025 15:07:17 UTC] [PAGO OK] idVenta=-OaQ8GVxj11GrUf9gBjy idPago=PG_1759244831322 http=200
+[30-Sep-2025 15:42:03 UTC] [PAGO OK] idVenta=-OaN2TLRKcPkhVoFpBTI idPago=PG_1759246910226 http=200
